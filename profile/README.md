@@ -16,6 +16,13 @@
 - **Investment Signal Hygiene** — Surfacing expense drag, allocation drift, and meaningful disclosures without market noise.
 - **Open Experiments** — Lightweight utilities, parsers, and prototypes built in the open.
 
+### Latest releases
+
+<!-- releases:start -->
+- No releases yet.
+<!-- releases:end -->
+
 ### Links
 
-- Website: [faint-signal-labs.github.io](https://faint-signal-labs.github.io)
+- Website: [faintsignallabs.com](https://faintsignallabs.com)
+- Releases: [faintsignallabs.com/releases](https://faintsignallabs.com/releases/)
