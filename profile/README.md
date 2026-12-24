@@ -19,11 +19,11 @@
 ### Latest releases
 
 <!-- releases:start -->
-- **HoldingsRisk** · Dec 20, 2026 · [Faster pages](https://faintsignallabs.com/releases/#holdingsrisk-28)
-- **CostCatchr** · Dec 19, 2026 · [More dependable updates](https://faintsignallabs.com/releases/#costcatchr-77)
-- **HoldingsRisk** · Dec 19, 2026 · [Live SEC updates restored](https://faintsignallabs.com/releases/#holdingsrisk-27)
-- **HoldingsRisk** · Dec 19, 2026 · [Ongoing incidents rechecked automatically](https://faintsignallabs.com/releases/#holdingsrisk-26)
-- **HoldingsRisk** · Dec 19, 2026 · [Plain-English filing summaries](https://faintsignallabs.com/releases/#holdingsrisk-25)
+- **HoldingsRisk** · Dec 24, 2026 · [Weekly encryption checks for every company](https://faintsignallabs.com/releases/#holdingsrisk-51)
+- **HoldingsRisk** · Dec 24, 2026 · [Failing sources pause themselves](https://faintsignallabs.com/releases/#holdingsrisk-50)
+- **HoldingsRisk** · Dec 23, 2026 · [Company pages show the same events as your dashboard](https://faintsignallabs.com/releases/#holdingsrisk-47)
+- **HoldingsRisk** · Dec 23, 2026 · [Your watchlist now shows real events](https://faintsignallabs.com/releases/#holdingsrisk-45)
+- **HoldingsRisk** · Dec 23, 2026 · [Starter watchlist uses real companies](https://faintsignallabs.com/releases/#holdingsrisk-44)
 
 [All releases](https://faintsignallabs.com/releases/) · [RSS](https://faintsignallabs.com/feed.xml)
 <!-- releases:end -->
