@@ -19,11 +19,11 @@
 ### Latest releases
 
 <!-- releases:start -->
+- **HoldingsRisk** · Dec 25, 2026 · [Clearer label for write-downs](https://faintsignallabs.com/releases/#holdingsrisk-71)
+- **HoldingsRisk** · Dec 25, 2026 · [Alerts from quarterly and annual reports](https://faintsignallabs.com/releases/#holdingsrisk-69)
+- **HoldingsRisk** · Dec 25, 2026 · [More breached companies in Sector Health](https://faintsignallabs.com/releases/#holdingsrisk-67)
+- **HoldingsRisk** · Dec 24, 2026 · [Compare sectors](https://faintsignallabs.com/releases/#holdingsrisk-63)
 - **HoldingsRisk** · Dec 24, 2026 · [Website security in plain words](https://faintsignallabs.com/releases/#holdingsrisk-62)
-- **HoldingsRisk** · Dec 24, 2026 · [A clearer overview](https://faintsignallabs.com/releases/#holdingsrisk-61)
-- **HoldingsRisk** · Dec 24, 2026 · [Plain risk status across the site](https://faintsignallabs.com/releases/#holdingsrisk-60)
-- **HoldingsRisk** · Dec 24, 2026 · [Website security at a glance](https://faintsignallabs.com/releases/#holdingsrisk-59)
-- **HoldingsRisk** · Dec 24, 2026 · [Clearer company pages](https://faintsignallabs.com/releases/#holdingsrisk-57)
 
 [All releases](https://faintsignallabs.com/releases/) · [RSS](https://faintsignallabs.com/feed.xml)
 <!-- releases:end -->
